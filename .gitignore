@@ -1,0 +1,18 @@
+# Corpus and generated index are data, not source
+/index/
+/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Runtime databases
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
